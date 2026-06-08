@@ -1,0 +1,1 @@
+This is a test document about the integration of Gemini API in the document summarizer application. The application previously used a local model which took 30+ seconds to summarize. Now, the backend has been updated to use the google-genai SDK with the gemini-2.5-flash model. This integration ensures fast summarization, reducing the processing time to 1-2 seconds.
